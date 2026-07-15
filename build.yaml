@@ -20,6 +20,17 @@
 ---
 include:
   - board: nice_nano_v2
+    shield: ergodash_dongle
+    artifact-name: ergodash_dongle
+  # The left half is central by default; force it to build as a peripheral
+  # so it pairs to the dongle instead.
+  - board: nice_nano_v2
     shield: ergodash_left
+    cmake-args: -DCONFIG_ZMK_SPLIT=y -DCONFIG_ZMK_SPLIT_ROLE_CENTRAL=n
+    artifact-name: ergodash_left_peripheral
   - board: nice_nano_v2
     shield: ergodash_right
+    artifact-name: ergodash_right
+  - board: nice_nano_v2
+    shield: settings_reset
+    artifact-name: settings_reset
