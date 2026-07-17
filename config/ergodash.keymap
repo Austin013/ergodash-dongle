@@ -50,7 +50,7 @@ behaviors {
 &kp  TAB      &kp  Q        &kp  W        &kp  E        &kp  R        &kp  T             &kp  LBKT             &kp  RBKT     &kp  Y             &kp  U        &kp  I        &kp  O        &kp  P        &kp  MINUS
 &kp  LANG1    &kp  A        &kp  S        &kp  D        &kp  F        &kp  G             &kp LG(LS(LC(N4)))    &kp LG(RET)   &kp  H             &kp  J        &kp  K        &kp  L        &kp  SEMI     &kp  SQT
 &kp  LSHFT    &kp  Z        &kp  X        &kp  C        &kp  V        &kp  B             &none                 &none         &kp  N             &kp  M        &kp  COMMA    &kp  DOT      &kp  UP       &kp  FSLH
-&mo 1         &kp LCTRL     &kp LALT      &kp  F13      &kp  LCMD     &td LSHIFT SPACE   &none                 &none         &td RSHIFT SPACE   &kp  BSPC     &kp  RSHFT    &kp  LEFT     &kp  DOWN     &kp  RIGHT
+&mo 1         &kp LCTRL     &kp  F13      &kp LALT            &kp  LCMD     &td LSHIFT SPACE   &none                 &none         &td RSHIFT SPACE   &kp  BSPC     &kp  RSHFT    &kp  LEFT     &kp  DOWN     &kp  RIGHT
                         >;
                   };
 
